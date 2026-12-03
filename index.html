@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101827">
+    <title>WeatherNow | Weather Dashboard</title>
+  <script type="module" crossorigin src="/WeatherNow/assets/index-NJsl9uXQ.js"></script>
+  <link rel="stylesheet" crossorigin href="/WeatherNow/assets/index-BJvX2Fc-.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="brand">
+            <span class="brand-icon">☀</span>
+            <h1>WeatherNow</h1>
+        </div>
+        <p>Your weather, at a glance.</p>
+    </header>
+
+    <main class="container">
+        <form id="searchForm" class="search-form">
+            <label class="sr-only" for="cityInput">Search for a city</label>
+            <input
+                type="search"
+                id="cityInput"
+                placeholder="Search for a city..."
+                autocomplete="off"
+                required
+            >
+            <button id="searchButton" type="submit">Search</button>
+        </form>
+
+        <p id="statusMessage" class="status-message" role="status">
+            Search for a city to see its weather.
+        </p>
+
+        <section class="current-weather panel">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">CURRENT CONDITIONS</span>
+                    <h2 id="cityName">Weather Overview</h2>
+                    <p id="date">--</p>
+                </div>
+                <img id="weatherIcon" src="" alt="" hidden>
+            </div>
+
+            <div class="temperature-area">
+                <h3 id="temperature">--°C</h3>
+                <p id="description">Search for a location</p>
+            </div>
+        </section>
+
+        <section class="details-section">
+            <div class="section-title">
+                <span class="eyebrow">AT A GLANCE</span>
+                <h2>Weather Details</h2>
+            </div>
+
+            <div class="details-grid">
+                <article class="detail-card">
+                    <span class="detail-icon">💧</span>
+                    <h3>Humidity</h3>
+                    <p id="humidity">--</p>
+                </article>
+
+                <article class="detail-card">
+                    <span class="detail-icon">💨</span>
+                    <h3>Wind Speed</h3>
+                    <p id="windSpeed">--</p>
+                </article>
+
+                <article class="detail-card">
+                    <span class="detail-icon">🌡️</span>
+                    <h3>Feels Like</h3>
+                    <p id="feelsLike">--</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="forecast-section panel">
+            <div class="section-title">
+                <span class="eyebrow">UPCOMING WEATHER</span>
+                <h2>5-Day Forecast</h2>
+            </div>
+
+            <div id="forecastContainer" class="forecast-grid">
+                <p class="empty-forecast">Your forecast will appear here.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Weather data provided by OpenWeather.</p>
+    </footer>
+
+</body>
+</html>
